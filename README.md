@@ -4,10 +4,11 @@
 [![Lean 4.35.0](https://img.shields.io/badge/Lean-4.35.0%20%28Zero%20sorry%29-blue.svg)](lean-toolchain)
 [![Verifier](https://img.shields.io/badge/verifier-Python%203.11%2B%20stdlib%20zero--float-brightgreen.svg)](verify_all.py)
 [![Manifest](https://img.shields.io/badge/manifest-36%20SHA--256%20files-007ec6.svg)](manifest.json)
+[![DOI](https://img.shields.io/badge/DOI-10.5281%2Fzenodo.25538920-007ec6.svg)](https://doi.org/10.5281/zenodo.25538920)
 [![License: MIT](https://img.shields.io/badge/License-MIT-green.svg)](LICENSE)
 
 **Author:** Younes Mouhib (Independent Researcher · `ysmouhib@gmail.com`)  
-**Companion Archives:** [`ysmouhib/graham-rothschild-ramsey-bridge`](https://github.com/ysmouhib/graham-rothschild-ramsey-bridge) ([`10.5281/zenodo.25449358`](https://doi.org/10.5281/zenodo.25449358)) · [`ysmouhib/poly-vdw-upper-bounds`](https://github.com/ysmouhib/poly-vdw-upper-bounds) ([`10.5281/zenodo.25449355`](https://doi.org/10.5281/zenodo.25449355)) · [`ysmouhib/kelley-meka-exterior-vdw`](https://github.com/ysmouhib/kelley-meka-exterior-vdw)
+**Companion Archives:** [`ysmouhib/graham-rothschild-ramsey-bridge`](https://github.com/ysmouhib/graham-rothschild-ramsey-bridge) ([`10.5281/zenodo.25449358`](https://doi.org/10.5281/zenodo.25449358)) · [`ysmouhib/poly-vdw-upper-bounds`](https://github.com/ysmouhib/poly-vdw-upper-bounds) ([`10.5281/zenodo.25449355`](https://doi.org/10.5281/zenodo.25449355)) · [`ysmouhib/kelley-meka-exterior-vdw`](https://github.com/ysmouhib/kelley-meka-exterior-vdw) ([`10.5281/zenodo.25538918`](https://doi.org/10.5281/zenodo.25538918))
 
 Self-contained, zero-float, kernel-verified formalization (`4` `Init`-only Lean `4.35.0` modules, `19,510` lines, `112` public / `311` source theorems, **`1,384` `.thmInfo` declarations** audited via `Lean.collectAxioms` with `0` forbidden axioms) paired with `12` standalone 2WL-DRUP proofs and `17` zero-float Python verification gates spanning exact finitary Hindman/Gowers thresholds, Boolean-algebra Ramsey & Graham–Rothschild bounds, non-abelian Heisenberg discrepancy escapes, and binary quadratic-form van der Waerden certificates.
 
@@ -97,4 +98,4 @@ The classical Greenwood–Gleason theorem ($R(3, 3, 3) = 17$) and Schur's number
 
 - **Graham–Rothschild, Hindman & Boolean-Algebra Ramsey Theory:** Builds on Schur (1916), Greenwood & Gleason (1955), Graham & Rothschild (1971), Hindman (1974), Gowers (1992), Gunderson, Rödl, & Sidorenko (1999), Johnston, Lu, & Milans (2015, `arXiv:1307.3312`), and Axenovich & Walzer (2017, `arXiv:1512.05565`).
 - **Polynomial van der Waerden & Higher-Order Uniformity:** Builds on Kelley & Meka (2023, `arXiv:2302.05537`), Leng & Milićević (`arXiv:2612.23392`), and our companion archives [`poly-vdw-upper-bounds`](https://github.com/ysmouhib/poly-vdw-upper-bounds) and [`kelley-meka-exterior-vdw`](https://github.com/ysmouhib/kelley-meka-exterior-vdw).
-- **License & Citation:** Released under the [MIT License](LICENSE). Machine-readable citation metadata is provided in [`CITATION.cff`](CITATION.cff) and [`.zenodo.json`](.zenodo.json).
+- **License & Citation:** Released under the [MIT License](LICENSE). Zenodo Concept DOI: [`10.5281/zenodo.25538920`](https://doi.org/10.5281/zenodo.25538920) (`v1.0.0` DOI: [`10.5281/zenodo.25538921`](https://doi.org/10.5281/zenodo.25538921)). Machine-readable citation metadata is provided in [`CITATION.cff`](CITATION.cff) and [`.zenodo.json`](.zenodo.json).
