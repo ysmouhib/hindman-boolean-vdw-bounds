@@ -1,0 +1,83 @@
+cff-version: 1.2.0
+title: "hindman-boolean-vdw-bounds: Exact Finitary Hindman FIN_1(2,3) = 14, Boolean-Algebra Ramsey Bounds, and Quadratic-Form van der Waerden Certificates"
+message: "If you use these Lean 4 formalizations, 2WL-DRUP proofs, or zero-float Kronecker SOS certificates, please cite this software."
+type: software
+authors:
+  - family-names: Mouhib
+    given-names: Younes
+    affiliation: "Independent Researcher"
+    email: "ysmouhib@gmail.com"
+repository-code: "https://github.com/ysmouhib/hindman-boolean-vdw-bounds"
+url: "https://github.com/ysmouhib/hindman-boolean-vdw-bounds"
+version: "1.0.0"
+date-released: "2026-12-22"
+license: MIT
+keywords:
+  - finitary Hindman theorem
+  - Graham-Rothschild theorem
+  - Boolean algebra Ramsey numbers
+  - polynomial van der Waerden numbers
+  - Lean 4
+  - DRUP certificates
+  - combinatorics
+references:
+  - type: article
+    title: "Ramsey's theorem for n-parameter sets"
+    authors:
+      - family-names: Graham
+        given-names: Ronald L.
+      - family-names: Rothschild
+        given-names: Bruce L.
+    journal: "Transactions of the American Mathematical Society"
+    volume: 159
+    start: 257
+    end: 292
+    year: 1971
+  - type: article
+    title: "Finite sums from sequences within cells of a partition of N"
+    authors:
+      - family-names: Hindman
+        given-names: Neil
+    journal: "Journal of Combinatorial Theory, Series A"
+    volume: 17
+    start: 1
+    end: 11
+    year: 1974
+  - type: article
+    title: "Boolean algebras and Lubell functions"
+    authors:
+      - family-names: Johnston
+        given-names: Travis
+      - family-names: Lu
+        given-names: Linyuan
+      - family-names: Milans
+        given-names: Kevin G.
+    journal: "Journal of Combinatorial Theory, Series A"
+    volume: 136
+    start: 174
+    end: 183
+    year: 2015
+  - type: article
+    title: "Boolean lattices: Ramsey properties and embeddings"
+    authors:
+      - family-names: Axenovich
+        given-names: Maria
+      - family-names: Walzer
+        given-names: Stefan
+    journal: "Order"
+    volume: 34
+    start: 287
+    end: 298
+    year: 2017
+abstract: >-
+  Self-contained, zero-float, kernel-verified formalization (4 Init-only Lean 4.35.0
+  modules, 19,510 lines, 112 public / 311 source theorems, 1,384 kernel thmInfo
+  declarations audited via Lean.collectAxioms with zero Mathlib, zero sorry, zero
+  native_decide, and zero custom axioms) paired with 12 standalone 2WL-DRUP proofs and
+  17 zero-float verification gates establishing exact FIN_1(2,3) = FIN_1^<(2,3) = FU(2,3) = 14,
+  exact HJ_2(2,2) = GR(2,2,0,2) = R_Alg(2) = 7, sharpened Boolean-algebra Ramsey bounds
+  GR(2,2,0,r) <= 18..166 and R_Alg(3) <= 47 with a 3-block N=36 barrier, Dinkelbach
+  Fejer-Riesz SOS bounds W_{a^2+3b^2}(3,3) <= 3,052,563 and W_{a^2+b^2}(3,3) <= 107,471,310,
+  zero-Fourier (4,2) bounds (85,091 / 111,627 / 302,410), Gallai rainbow-forcing thresholds,
+  and the 1,770-feature all-oblique all-order (|S| <= 6) 2D polynomial fiber barrier for
+  W_{a^2+b^2}(5,2).

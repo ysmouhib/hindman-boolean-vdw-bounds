@@ -1,0 +1,14 @@
+name = "HindmanBooleanVdwBounds"
+defaultTargets = ["CrossTheoryBreakthroughs2026", "VdwHjDirectBreakthroughs2026", "FurtherBreakthroughs2026", "Round4Breakthroughs2026"]
+
+[[lean_lib]]
+name = "CrossTheoryBreakthroughs2026"
+
+[[lean_lib]]
+name = "VdwHjDirectBreakthroughs2026"
+
+[[lean_lib]]
+name = "FurtherBreakthroughs2026"
+
+[[lean_lib]]
+name = "Round4Breakthroughs2026"

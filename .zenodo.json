@@ -1,0 +1,24 @@
+{
+  "title": "hindman-boolean-vdw-bounds: Exact Finitary Hindman FIN_1(2,3) = 14, Boolean-Algebra Ramsey Bounds, and Quadratic-Form van der Waerden Certificates (v1.0.0)",
+  "upload_type": "software",
+  "description": "<p>Self-contained, zero-float, kernel-verified formalization across 4 <code>Init</code>-only Lean 4.35.0 modules (19,510 lines, 112 public / 311 source theorems, 1,384 kernel <code>.thmInfo</code> declarations audited via <code>Lean.collectAxioms</code> with zero Mathlib, zero <code>sorry</code>, zero <code>native_decide</code>, and zero custom axioms), paired with 12 standalone 2WL-DRUP proofs and 17 zero-float Python standard-library verification gates.</p><ul><li><strong>Exact Finitary Hindman &amp; Gowers Thresholds:</strong> Determines <code>FIN_1(2, 3) = FIN_1^&lt;(2, 3) = FU(2, 3) = 14 = S(3) + 1 &lt; 16 = R(3, 3, 3) - 1</code> via pure-kernel Lean 4 structural theorems (all-gap contiguous-deletion degree bound <code>&le; 5</code>, split-star obstruction, <code>K_5</code>/<code>K_4</code> reductions), first-principles 2WL-DRUP exhaustions of triangle-free 3-colorings of <code>K_16</code> and <code>K_15</code>, a 62,209-line 2WL-DRUP refutation of all 1,024 <code>N = 15</code> matrices, and exhaustive 1-hole refutation of all 429,464 rev+<code>S_3</code>-canonical <code>N = 14</code> matrices; plus exact 2WL-DRUP thresholds <code>FIN_1^&lt;(2, 2) = 5</code> and <code>FIN_{2,sym}^&lt;(2, 2) = 13</code>.</li><li><strong>Boolean-Algebra Ramsey, Graham–Rothschild &amp; Nilpotent Escapes:</strong> First pure-kernel Lean 4 proof of exact <code>HJ_2(2, 2) = GR(2, 2, 0, 2) = R_Alg(2) = 7</code> (131-leaf constructive BDT escaping the 2-block rank-projection barrier); asymmetric chain-product Zarankiewicz bounds <code>GR(2, 2, 0, r) &le; 18, 31, 47, 66, 111, 166</code> and <code>R_Alg(3) = GR(2, 3, 0, 2) &le; 47</code> paired with an explicit <code>24 &times; 9 &times; 6</code> (<code>N = 36</code>) 3-block rank-projection barrier in Lean 4; uniform-density <code>DHJ_2(2, 1/r)</code> bounds; Heisenberg <code>H_3(F_2)</code> bent-phase avoidance across scales <code>k &equiv; 1, 2 (mod 4)</code>; and the <code>[4]^3</code> all-scale strict <code>3-vs-1</code> discrepancy witness.</li><li><strong>Quadratic-Form van der Waerden &amp; (5, 2) Fiber Impossibility:</strong> Dinkelbach Fej&eacute;r–Riesz SOS upper bounds <code>W_{a^2+3b^2}(3, 3) &le; 3,052,563</code> and <code>W_{a^2+b^2}(3, 3) &le; 107,471,310</code>; pure-kernel Lean 4 zero-Fourier <code>(4, 2)</code> bounds (<code>85,091</code> / <code>111,627</code> / <code>302,410</code>); exact 2WL-DRUP thresholds <code>W_{a^2+b^2}(3, 2) = 21 &lt; 22 = N_rain</code> and <code>W_{a^2+3b^2}(3, 2) = N_rain = 17</code>; and the complete 1,770-feature all-oblique all-order (<code>|S| &le; 6</code>) Farkas impossibility theorem on the <code>6 &times; 5</code> polynomial fiber for <code>W_{a^2+b^2}(5, 2)</code>.</li></ul>",
+  "creators": [
+    {
+      "name": "Mouhib, Younes",
+      "affiliation": "Independent Researcher"
+    }
+  ],
+  "access_right": "open",
+  "license": "MIT",
+  "keywords": [
+    "finitary Hindman theorem",
+    "Graham-Rothschild theorem",
+    "Boolean algebra Ramsey numbers",
+    "polynomial van der Waerden numbers",
+    "Lean 4",
+    "DRUP certificates",
+    "combinatorics"
+  ],
+  "version": "1.0.0",
+  "publication_date": "2026-12-22"
+}

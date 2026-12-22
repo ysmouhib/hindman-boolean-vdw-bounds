@@ -1,0 +1,188 @@
+{
+  "schema": "hindman-boolean-vdw-bounds-manifest-v1",
+  "hash_algorithm": "sha256",
+  "file_count": 36,
+  "total_bytes": 33010438,
+  "files": [
+    {
+      "path": "audit_lean_axioms.py",
+      "size_bytes": 7504,
+      "sha256": "602d0a8812b5ce6e80d1b66784b3dad56ecd54961b19eb7539d9ea6fd1cb0f75"
+    },
+    {
+      "path": "CERT_CROSS_THEORY_BREAKTHROUGHS_2026.json",
+      "size_bytes": 20831,
+      "sha256": "71c76e5734d684035ae9c5f3461899feaff48d184c75d516e9c6e72363bbe42a"
+    },
+    {
+      "path": "CERT_VDW_HJ_DIRECT_BREAKTHROUGHS_2026.json",
+      "size_bytes": 17679530,
+      "sha256": "488f63fd6a01cbe2e58752e3eea2742898216533202664eafe13ab17035db57b"
+    },
+    {
+      "path": "CrossTheoryBreakthroughs2026.lean",
+      "size_bytes": 78955,
+      "sha256": "8dea3baa2befa9cf1a9dcb4c1c1f90004858978c19ba972e3d17704128c5f46c"
+    },
+    {
+      "path": "fin1_ord_n15_k16_rep1_1024.cnf",
+      "size_bytes": 1726835,
+      "sha256": "d76bf1e2fad9ac37364b03e0361edc51448c7093dd18bbd819d81df5e5156eb6"
+    },
+    {
+      "path": "fin1_ord_n15_k16_rep1_1024.drup",
+      "size_bytes": 923153,
+      "sha256": "d8bbc779c95a77bce278e3140102f14fd5b6442f57a7f7b7b97793d189dae6f5"
+    },
+    {
+      "path": "fin1_ordered_m2_r2_eq_5.cnf",
+      "size_bytes": 1851,
+      "sha256": "600456bd74db4ee5e6e493755d913be69b2269764f0d83f2e8a8538729b65fdf"
+    },
+    {
+      "path": "fin1_ordered_m2_r2_eq_5.drup",
+      "size_bytes": 906,
+      "sha256": "0acdc27098cc3014aade68a012daeb06dac6dce81b73a3912e01cc3072ce8c09"
+    },
+    {
+      "path": "fin2_sym_ordered_m2_r2_eq_13.cnf",
+      "size_bytes": 25905,
+      "sha256": "4f0f386b91e9e20b92a613afa55fcb5d67128ee00570e7e9fab8d8019e80cbb5"
+    },
+    {
+      "path": "fin2_sym_ordered_m2_r2_eq_13.drup",
+      "size_bytes": 212588,
+      "sha256": "0617b5ac9304b003052434fae7f4d97d324670eeb0d7940d94d8a89d8a80b0b8"
+    },
+    {
+      "path": "FurtherBreakthroughs2026.lean",
+      "size_bytes": 420752,
+      "sha256": "bb97a2d3e1d606fa51062930650d11fbf2ecf921cdb2200f99e522fe43e2bfda"
+    },
+    {
+      "path": "hj2_2_2_multiblock_3_2_2_eq_7.cnf",
+      "size_bytes": 9197,
+      "sha256": "909802ca8e677d68724da8d9e732a984f7ab329571ff55e39350cb8187b6e25a"
+    },
+    {
+      "path": "hj2_2_2_multiblock_3_2_2_eq_7.drup",
+      "size_bytes": 6086,
+      "sha256": "87c3e5ed5323550b7f40e813d323dc360609097be9113982e04ec30832328a5e"
+    },
+    {
+      "path": "k15_exhaustion_C4_col0.cnf",
+      "size_bytes": 26958,
+      "sha256": "3ee1e294932a64bf43a95f0dc9410070aadbf8aa0c67bb9d62d2fa56fa642fb3"
+    },
+    {
+      "path": "k15_exhaustion_C4_col0.drup",
+      "size_bytes": 1309248,
+      "sha256": "b366bc6cc1f648ef927112047885abf955b8b43692b422e8f990c738d27f206f"
+    },
+    {
+      "path": "k15_exhaustion_C4_col1.cnf",
+      "size_bytes": 26958,
+      "sha256": "a62d0a1de3c0c234b8f01b727cd28cd1f92836b0d4ebf803239a612f737d70db"
+    },
+    {
+      "path": "k15_exhaustion_C4_col1.drup",
+      "size_bytes": 1178157,
+      "sha256": "0934bf71ec1be381f4e24ab8fe6881b26e56ae7507441f2b392f2c2e2f0d28e5"
+    },
+    {
+      "path": "k15_exhaustion_P4_selfdual.cnf",
+      "size_bytes": 321558,
+      "sha256": "b6057397601ba51087cb74e5d93f4a9748065cd1fca83a59552a3a66a1e0dadd"
+    },
+    {
+      "path": "k15_exhaustion_P4_selfdual.drup",
+      "size_bytes": 2302949,
+      "sha256": "44cf875e67fe64dad142d426303eb8c05ae51195f94835ca8554597b1d48e86b"
+    },
+    {
+      "path": "k16_exhaustion_C5x3.cnf",
+      "size_bytes": 372584,
+      "sha256": "86c78b70aacd14582520e1f19c94c9ad939d418391c573373c1bd4f6bdb880bf"
+    },
+    {
+      "path": "k16_exhaustion_C5x3.drup",
+      "size_bytes": 5710067,
+      "sha256": "32946152ef11f827e8fea5a01f8a2bbf48092476a6bf6b8a16e0152c21ab31c5"
+    },
+    {
+      "path": "lakefile.toml",
+      "size_bytes": 369,
+      "sha256": "227fb8913212552738b50ec9986cab7536c9af11ae1dc2e0334e9ef4c2844cd2"
+    },
+    {
+      "path": "lean-toolchain",
+      "size_bytes": 25,
+      "sha256": "ca5f1f601d34c49079e38d7e7041eb0f2a9c227fbc1df0f404820069a052330c"
+    },
+    {
+      "path": "Rainbow_a2_3b2_3_3_eq_17.cnf",
+      "size_bytes": 5345,
+      "sha256": "86711666b892a0c9a6ea761186385550353fccab2c1287b14a60078778b42656"
+    },
+    {
+      "path": "Rainbow_a2_3b2_3_3_eq_17.drup",
+      "size_bytes": 5098,
+      "sha256": "0bb5f91a562cdee4ba27fe004e79b635f718a92b67435a214b21c45bcee83285"
+    },
+    {
+      "path": "Rainbow_sum2sq_3_3_eq_22.cnf",
+      "size_bytes": 10257,
+      "sha256": "6ab48547eee2f3b9d3df6b19eb3716a8f31fc0e8750657e44766f9ed8bdb5fa3"
+    },
+    {
+      "path": "Rainbow_sum2sq_3_3_eq_22.drup",
+      "size_bytes": 5121,
+      "sha256": "0c90aa27fc784e7443a4ff4f460dfda12785be14d745df9d8fc43066656a1c2f"
+    },
+    {
+      "path": "Round4Breakthroughs2026.lean",
+      "size_bytes": 253924,
+      "sha256": "8de9669ceed1c1e46eefbf7384652c718acab06ad4f42fa55f0aa8ec0f499c42"
+    },
+    {
+      "path": "VdwHjDirectBreakthroughs2026.lean",
+      "size_bytes": 267090,
+      "sha256": "a1156781ed8faea68026df3ed376163e1bf370ce7ad748db7ad4357b71f35ddf"
+    },
+    {
+      "path": "verify_all.py",
+      "size_bytes": 254,
+      "sha256": "07fb9349c731c87426f9c91246cdb6efce462f717c5bd55d6a2a2e525ec0be7a"
+    },
+    {
+      "path": "verify_all_cross_theory_2026.py",
+      "size_bytes": 30319,
+      "sha256": "74e9ab41ee8d760151bfadffc7f50f20eb0345a385b34514ef50c7c11f35dbe7"
+    },
+    {
+      "path": "verify_vdw_hj_breakthroughs_2026.py",
+      "size_bytes": 66975,
+      "sha256": "faa6d7e0ce096f9421eaf30fac94fa6f15566ddc39e19b85b787a8ba2283247c"
+    },
+    {
+      "path": "W_a2_3b2_3_2_eq_17.cnf",
+      "size_bytes": 842,
+      "sha256": "bb248a6836a557a12d7ac553642aec321c5cbd3c66ff7767424b559d2cb35e68"
+    },
+    {
+      "path": "W_a2_3b2_3_2_eq_17.drup",
+      "size_bytes": 311,
+      "sha256": "2e366a0bc940c4b44dd70ea03bc44dcb6ebde57ece466afab64c238e4765cc01"
+    },
+    {
+      "path": "W_sum2sq_3_2_eq_21.cnf",
+      "size_bytes": 1576,
+      "sha256": "6737019642c5a9fafaa7c459a0320087686f216ea63740c824fa8939dbbdb871"
+    },
+    {
+      "path": "W_sum2sq_3_2_eq_21.drup",
+      "size_bytes": 360,
+      "sha256": "95fb93f46b50696cff29477c51b726cc1893d219563bd2509e53a73721743971"
+    }
+  ]
+}

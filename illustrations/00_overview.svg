@@ -1,0 +1,86 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 1120 420" width="1120" height="420">
+  <defs>
+    <linearGradient id="bg" x1="0" y1="0" x2="1" y2="1">
+      <stop offset="0%" stop-color="#0b111a"/>
+      <stop offset="100%" stop-color="#0f1724"/>
+    </linearGradient>
+    <linearGradient id="hdr" x1="0" y1="0" x2="1" y2="0">
+      <stop offset="0%" stop-color="#162235"/>
+      <stop offset="100%" stop-color="#101927"/>
+    </linearGradient>
+  </defs>
+  <style>
+    .bg { fill: url(#bg); stroke: #22324a; stroke-width: 1.5; }
+    .hdr { fill: url(#hdr); stroke: #24354e; stroke-width: 1; }
+    .card { fill: #121c2b; stroke: #24344d; stroke-width: 1.3; }
+    .kpi { fill: #131f30; stroke: #293c59; stroke-width: 1.2; }
+    .title { font-family: -apple-system, BlinkMacSystemFont, 'Segoe UI', Inter, Arial, sans-serif; font-size: 18px; font-weight: 700; fill: #f8fafc; }
+    .subtitle { font-family: -apple-system, BlinkMacSystemFont, 'Segoe UI', Inter, Arial, sans-serif; font-size: 11.6px; fill: #94a9c4; }
+    .kpi-num { font-family: 'JetBrains Mono', Consolas, monospace; font-size: 15px; font-weight: 700; }
+    .kpi-lbl { font-family: -apple-system, BlinkMacSystemFont, 'Segoe UI', Inter, Arial, sans-serif; font-size: 10.6px; fill: #9fb3cd; }
+    .h2-gold { font-family: -apple-system, BlinkMacSystemFont, 'Segoe UI', Inter, Arial, sans-serif; font-size: 13.5px; font-weight: 700; fill: #f5b041; }
+    .h2-cyan { font-family: -apple-system, BlinkMacSystemFont, 'Segoe UI', Inter, Arial, sans-serif; font-size: 13.5px; font-weight: 700; fill: #38bdf8; }
+    .h2-green { font-family: -apple-system, BlinkMacSystemFont, 'Segoe UI', Inter, Arial, sans-serif; font-size: 13.5px; font-weight: 700; fill: #34d399; }
+    .mono { font-family: 'JetBrains Mono', Consolas, monospace; font-size: 11px; fill: #e2e8f0; }
+    .muted { font-family: -apple-system, BlinkMacSystemFont, 'Segoe UI', Inter, Arial, sans-serif; font-size: 10.6px; fill: #8fa5c2; }
+  </style>
+  <rect class="bg" x="1" y="1" width="1118" height="418" rx="14"/>
+  <rect class="hdr" x="18" y="14" width="1084" height="60" rx="10"/>
+  <text x="36" y="39" class="title">Hindman, Boolean-Algebra Ramsey &amp; Quadratic-Form vdW Bounds</text>
+  <text x="36" y="59" class="subtitle">Exact FIN_1(2,3) = 14 · Exact HJ_2(2,2) = R_Alg(2) = 7 · R_Alg(3) in [20, 47] · Dinkelbach (3,3) SOS · 1,770-feature (5,2) Fiber Seal · Init-only Lean 4.35.0</text>
+
+  <rect class="kpi" x="18" y="86" width="262" height="52" rx="8"/>
+  <text x="34" y="108" class="kpi-num" fill="#f5b041">4 Init-Only Modules</text>
+  <text x="34" y="126" class="kpi-lbl">19,510 lines · 1,384 .thmInfo · 0 bad</text>
+
+  <rect class="kpi" x="292" y="86" width="262" height="52" rx="8"/>
+  <text x="308" y="108" class="kpi-num" fill="#38bdf8">12 2WL-DRUP Proofs</text>
+  <text x="308" y="126" class="kpi-lbl">FIN_1(2,3)=14 · HJ_2=7 · Gallai gaps</text>
+
+  <rect class="kpi" x="566" y="86" width="262" height="52" rx="8"/>
+  <text x="582" y="108" class="kpi-num" fill="#34d399">17/17 Zero-Float Gates</text>
+  <text x="582" y="126" class="kpi-lbl">0 floats · 0 '/' · AST-self-audited</text>
+
+  <rect class="kpi" x="840" y="86" width="262" height="52" rx="8"/>
+  <text x="856" y="108" class="kpi-num" fill="#c084fc">36 Manifest Files</text>
+  <text x="856" y="126" class="kpi-lbl">33.0 MB LF-clean · SHA-256 verified</text>
+
+  <rect class="card" x="18" y="152" width="352" height="248" rx="10"/>
+  <rect x="18" y="152" width="352" height="4" rx="2" fill="#f5b041"/>
+  <text x="34" y="178" class="h2-gold">1. Exact Finitary Hindman &amp; Gowers</text>
+  <text x="34" y="202" class="mono">• FIN_1(2,3) = FIN_1^&lt;(2,3) = 14 exact!</text>
+  <text x="34" y="222" class="mono">  (= FU(2,3) = S(3)+1 &lt; 16 = R(3,3,3)-1)</text>
+  <text x="34" y="242" class="mono">• All-gap deg &lt;= 5 &amp; Split-Star in Lean 4</text>
+  <text x="34" y="262" class="mono">• K_16 / K_15 DRUP + 1,024 N=15 DRUP</text>
+  <text x="34" y="282" class="mono">• 429,464 rev+S_3 canonical N=14 refut.</text>
+  <text x="34" y="302" class="mono">• FIN_1^&lt;(2,2) = 5 (89-line 2WL-DRUP)</text>
+  <text x="34" y="322" class="mono">• FIN_{2,sym}^&lt;(2,2) = 13 (6,687 DRUP)</text>
+  <text x="34" y="352" class="muted">Collapses the constructive [14, 16]</text>
+  <text x="34" y="370" class="muted">sandwich cleanly to exact value 14.</text>
+
+  <rect class="card" x="384" y="152" width="352" height="248" rx="10"/>
+  <rect x="384" y="152" width="352" height="4" rx="2" fill="#38bdf8"/>
+  <text x="400" y="178" class="h2-cyan">2. Boolean-Algebra Ramsey &amp; H_3(F_2)</text>
+  <text x="400" y="202" class="mono">• HJ_2(2,2) = R_Alg(2) = 7 (100% Lean 4)</text>
+  <text x="400" y="222" class="mono">• 2-block rank barrier vs (3,2,2) BDT</text>
+  <text x="400" y="242" class="mono">• GR(2,2,0,r): r=3:18, 4:31, ..., 10:166</text>
+  <text x="400" y="262" class="mono">• R_Alg(3) = GR(2,3,0,2) &lt;= 47 (32x11x7)</text>
+  <text x="400" y="282" class="mono">• 3-block N=36 (24x9x6) barrier (Lean 4)</text>
+  <text x="400" y="302" class="mono">• DHJ_2(2, 1/r): 38, 189, 552, 1427, 3624</text>
+  <text x="400" y="322" class="mono">• H_3(F_2) bent phase + [4]^3 strict 3v1</text>
+  <text x="400" y="352" class="muted">Every GR(2,m,0,r) upper bound and rank</text>
+  <text x="400" y="370" class="muted">barrier is pure-kernel Tier-1 Lean 4.</text>
+
+  <rect class="card" x="750" y="152" width="352" height="248" rx="10"/>
+  <rect x="750" y="152" width="352" height="4" rx="2" fill="#34d399"/>
+  <text x="766" y="178" class="h2-green">3. Quadratic-Form vdW &amp; (5,2) Seal</text>
+  <text x="766" y="202" class="mono">• W_{a^2+3b^2}(3,3) &lt;= 3,052,563 (SOS)</text>
+  <text x="766" y="222" class="mono">• W_{a^2+b^2}(3,3) &lt;= 107,471,310 (SOS)</text>
+  <text x="766" y="242" class="mono">• (4,2) 0-Fourier: 85,091 / 111,627 /</text>
+  <text x="766" y="262" class="mono">  302,410 (all pure-kernel Lean 4!)</text>
+  <text x="766" y="282" class="mono">• W_{a^2+b^2}(3,2)=21 vs N_rain=22 (DRUP)</text>
+  <text x="766" y="302" class="mono">• W_{a^2+3b^2}(3,2)=17 = N_rain (DRUP)</text>
+  <text x="766" y="322" class="mono">• (5,2) 6x5 fiber: 1,770-feat &gt;= +1/4877</text>
+  <text x="766" y="352" class="muted">Seals all oblique shifts &amp; slice orders</text>
+  <text x="766" y="370" class="muted">|S| &lt;= 6 on W_{a^2+b^2}(5,2) 6x5 fiber.</text>
+</svg>
